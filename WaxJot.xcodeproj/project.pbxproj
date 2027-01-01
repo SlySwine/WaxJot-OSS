@@ -1,0 +1,770 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+		88CEAA489E5229503EE15E09 = {
+			isa = PBXFileReference;
+			path = "Config/Base.xcconfig";
+			sourceTree = "<group>";
+			lastKnownFileType = "text.xcconfig";
+		};
+		1512F7CAA4203FDFF2D69EF9 = {
+			isa = PBXFileReference;
+			path = "Shared/Dial.swift";
+			sourceTree = "<group>";
+			lastKnownFileType = "sourcecode.swift";
+		};
+		DB26B3A185073B68B63F9AA9 = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Application;
+			sourceTree = "<group>";
+		};
+		5CD1A383A7404637B55B9754 = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		4255A16917CA1E7AB6C2EC01 = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Processing;
+			sourceTree = "<group>";
+		};
+		5DEC6C70C0EC88F50B89B35B = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Watch;
+			sourceTree = "<group>";
+		};
+		BEFF8D37109FE35FA399ED84 = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Widget;
+			sourceTree = "<group>";
+		};
+		8D52EBE5ACA6E30A05BCA76F = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Phone;
+			sourceTree = "<group>";
+		};
+		90E79A6B58AF4EA096AF3888 = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		D802B149BE3EC4510856FC4B = {
+			isa = PBXFileReference;
+			path = "Config/Phone.plist";
+			lastKnownFileType = "text.plist.xml";
+			sourceTree = "<group>";
+		};
+		77BE62EF51D30610196C604D = {
+			isa = PBXFileReference;
+			explicitFileType = "wrapper.application";
+			includeInIndex = 0;
+			path = "WaxJot.app";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		0E0712EAF58DEB568484D972 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (BCD7BF3DC706456FA66317EB,);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DCB474987B1647E39EA63341 = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "Packages/WaxJotWhisper";
+		};
+		031B5038AC9C421D9BB60AA5 = {
+			isa = XCSwiftPackageProductDependency;
+			package = DCB474987B1647E39EA63341;
+			productName = WaxJotWhisper;
+		};
+		FB4106A50FBA433F9096BD20 = {
+			isa = PBXBuildFile;
+			productRef = 031B5038AC9C421D9BB60AA5;
+		};
+		E4821B45067DA30C01C7BE4C = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (FB4106A50FBA433F9096BD20,);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		219CF8C89B7281C0627907D8 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		939E1DB5D192FBFC87DD398F = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0;
+			proxyType = 1;
+			remoteGlobalIDString = 27C210E59AA90345C87CFFA4;
+			remoteInfo = "WaxJot Watch";
+		};
+		67CAD2474BEF927F204D76C8 = {
+			isa = PBXTargetDependency;
+			target = 27C210E59AA90345C87CFFA4;
+			targetProxy = 939E1DB5D192FBFC87DD398F;
+		};
+		37E72667EAFEE139990B1016 = {
+			isa = PBXBuildFile;
+			fileRef = A6BD51A0F011CB10C4980A8C;
+			settings = {
+				ATTRIBUTES = (RemoveHeadersOnCopy,);
+			};
+		};
+		3A8858DC49C212C253F554F9 = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (37E72667EAFEE139990B1016,);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B501A86A938AE1EF93B18EBC = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				"SWIFT_VERSION" = "5.0";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "$(WAXJOT_ID)";
+				"MARKETING_VERSION" = "0.1.0";
+				"CURRENT_PROJECT_VERSION" = 49;
+				"INFOPLIST_FILE" = "Config/Phone.plist";
+				"CODE_SIGN_ENTITLEMENTS" = "$(WAXJOT_PHONE_ENTITLEMENTS_$(WAXJOT_TIME_SENSITIVE))";
+				"GENERATE_INFOPLIST_FILE" = NO;
+				SDKROOT = iphoneos;
+				"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+				"CODE_SIGN_STYLE" = Automatic;
+				"TARGETED_DEVICE_FAMILY" = 1;
+				"SKIP_INSTALL" = NO;
+				"LD_RUNPATH_SEARCH_PATHS" = ("$(inherited)","@executable_path/Frameworks",);
+				"IPHONEOS_DEPLOYMENT_TARGET" = "26.0";
+				"SUPPORTS_MACCATALYST" = NO;
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = AppIcon;
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"DEBUG_INFORMATION_FORMAT" = dwarf;
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG $(inherited)";
+				"ONLY_ACTIVE_ARCH" = YES;
+				"ENABLE_TESTABILITY" = YES;
+			};
+			baseConfigurationReference = 88CEAA489E5229503EE15E09;
+		};
+		DC25CB9D5F8050A7566A0F22 = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				"SWIFT_VERSION" = "5.0";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "$(WAXJOT_ID)";
+				"MARKETING_VERSION" = "0.1.0";
+				"CURRENT_PROJECT_VERSION" = 49;
+				"INFOPLIST_FILE" = "Config/Phone.plist";
+				"CODE_SIGN_ENTITLEMENTS" = "$(WAXJOT_PHONE_ENTITLEMENTS_$(WAXJOT_TIME_SENSITIVE))";
+				"GENERATE_INFOPLIST_FILE" = NO;
+				SDKROOT = iphoneos;
+				"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+				"CODE_SIGN_STYLE" = Automatic;
+				"TARGETED_DEVICE_FAMILY" = 1;
+				"SKIP_INSTALL" = NO;
+				"LD_RUNPATH_SEARCH_PATHS" = ("$(inherited)","@executable_path/Frameworks",);
+				"IPHONEOS_DEPLOYMENT_TARGET" = "26.0";
+				"SUPPORTS_MACCATALYST" = NO;
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = AppIcon;
+				"SWIFT_COMPILATION_MODE" = wholemodule;
+				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+				"VALIDATE_PRODUCT" = YES;
+			};
+			baseConfigurationReference = 88CEAA489E5229503EE15E09;
+		};
+		FD88D1A76ABD0A8BBDD3FEC7 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (B501A86A938AE1EF93B18EBC,DC25CB9D5F8050A7566A0F22,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D1C19036C8F1FB9192789975 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FD88D1A76ABD0A8BBDD3FEC7;
+			buildPhases = (0E0712EAF58DEB568484D972,E4821B45067DA30C01C7BE4C,219CF8C89B7281C0627907D8,3A8858DC49C212C253F554F9,13FA0574550B4ECEA8FAA427,);
+			buildRules = ();
+			dependencies = (67CAD2474BEF927F204D76C8,56FD7E2C76134DA190A1D657,);
+			fileSystemSynchronizedGroups = (5CD1A383A7404637B55B9754,DB26B3A185073B68B63F9AA9,8D52EBE5ACA6E30A05BCA76F,4255A16917CA1E7AB6C2EC01,);
+			name = WaxJot;
+			packageProductDependencies = (031B5038AC9C421D9BB60AA5,);
+			productName = WaxJot;
+			productReference = 77BE62EF51D30610196C604D;
+			productType = "com.apple.product-type.application";
+		};
+		BB57CB4DC927812484CF2385 = {
+			isa = PBXFileReference;
+			path = "Config/Watch.plist";
+			lastKnownFileType = "text.plist.xml";
+			sourceTree = "<group>";
+		};
+		A6BD51A0F011CB10C4980A8C = {
+			isa = PBXFileReference;
+			explicitFileType = "wrapper.application";
+			includeInIndex = 0;
+			path = "WaxJot Watch.app";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		0C36DC56C6B9A88700BC585C = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		49BEABB8F1ED68BDCAF5B2E8 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		949FCE3078DEECB263281184 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2896552DC62E5250915134D6 = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0;
+			proxyType = 1;
+			remoteGlobalIDString = FB2868184564BE1F57B055A4;
+			remoteInfo = "WaxJot Face";
+		};
+		96E0CB5977A15D13892A68D7 = {
+			isa = PBXTargetDependency;
+			target = FB2868184564BE1F57B055A4;
+			targetProxy = 2896552DC62E5250915134D6;
+		};
+		092C3135019C06F686029EF2 = {
+			isa = PBXBuildFile;
+			fileRef = F0BA26E2003D5ED8F0CA6D96;
+			settings = {
+				ATTRIBUTES = (RemoveHeadersOnCopy,);
+			};
+		};
+		5F82330365F56DD19477D660 = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (092C3135019C06F686029EF2,);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D337B0E33328A9B1606D13DF = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				"SWIFT_VERSION" = "5.0";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "$(WAXJOT_ID).watchkitapp";
+				"MARKETING_VERSION" = "0.1.0";
+				"CURRENT_PROJECT_VERSION" = 49;
+				"INFOPLIST_FILE" = "Config/Watch.plist";
+				"GENERATE_INFOPLIST_FILE" = NO;
+				SDKROOT = watchos;
+				"SUPPORTED_PLATFORMS" = "watchos watchsimulator";
+				"CODE_SIGN_STYLE" = Automatic;
+				"TARGETED_DEVICE_FAMILY" = 4;
+				"SKIP_INSTALL" = YES;
+				"LD_RUNPATH_SEARCH_PATHS" = ("$(inherited)","@executable_path/Frameworks",);
+				"WATCHOS_DEPLOYMENT_TARGET" = "26.0";
+				"CODE_SIGN_ENTITLEMENTS" = "$(WAXJOT_WATCH_ENTITLEMENTS_$(WAXJOT_TIME_SENSITIVE))";
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = "$(WAXJOT_WATCH_ICON)";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"DEBUG_INFORMATION_FORMAT" = dwarf;
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG $(inherited)";
+				"ONLY_ACTIVE_ARCH" = YES;
+				"ENABLE_TESTABILITY" = YES;
+			};
+			baseConfigurationReference = 88CEAA489E5229503EE15E09;
+		};
+		B1E19B675D30D7A56F96F5DD = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				"SWIFT_VERSION" = "5.0";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "$(WAXJOT_ID).watchkitapp";
+				"MARKETING_VERSION" = "0.1.0";
+				"CURRENT_PROJECT_VERSION" = 49;
+				"INFOPLIST_FILE" = "Config/Watch.plist";
+				"GENERATE_INFOPLIST_FILE" = NO;
+				SDKROOT = watchos;
+				"SUPPORTED_PLATFORMS" = "watchos watchsimulator";
+				"CODE_SIGN_STYLE" = Automatic;
+				"TARGETED_DEVICE_FAMILY" = 4;
+				"SKIP_INSTALL" = YES;
+				"LD_RUNPATH_SEARCH_PATHS" = ("$(inherited)","@executable_path/Frameworks",);
+				"WATCHOS_DEPLOYMENT_TARGET" = "26.0";
+				"CODE_SIGN_ENTITLEMENTS" = "$(WAXJOT_WATCH_ENTITLEMENTS_$(WAXJOT_TIME_SENSITIVE))";
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = "$(WAXJOT_WATCH_ICON)";
+				"SWIFT_COMPILATION_MODE" = wholemodule;
+				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+				"VALIDATE_PRODUCT" = YES;
+			};
+			baseConfigurationReference = 88CEAA489E5229503EE15E09;
+		};
+		71E861E0D8511E06E7BCDD4F = {
+			isa = XCConfigurationList;
+			buildConfigurations = (D337B0E33328A9B1606D13DF,B1E19B675D30D7A56F96F5DD,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		27C210E59AA90345C87CFFA4 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 71E861E0D8511E06E7BCDD4F;
+			buildPhases = (0C36DC56C6B9A88700BC585C,49BEABB8F1ED68BDCAF5B2E8,949FCE3078DEECB263281184,5F82330365F56DD19477D660,);
+			buildRules = ();
+			dependencies = (96E0CB5977A15D13892A68D7,);
+			fileSystemSynchronizedGroups = (5CD1A383A7404637B55B9754,DB26B3A185073B68B63F9AA9,5DEC6C70C0EC88F50B89B35B,);
+			name = "WaxJot Watch";
+			productName = "WaxJot Watch";
+			productReference = A6BD51A0F011CB10C4980A8C;
+			productType = "com.apple.product-type.application";
+		};
+		3E024C54079EC8F53DC45607 = {
+			isa = PBXFileReference;
+			path = "Config/Widget.plist";
+			lastKnownFileType = "text.plist.xml";
+			sourceTree = "<group>";
+		};
+		F0BA26E2003D5ED8F0CA6D96 = {
+			isa = PBXFileReference;
+			explicitFileType = "wrapper.app-extension";
+			includeInIndex = 0;
+			path = "WaxJot Face.appex";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		F3309C5B7A07B25905A979F9 = {
+			isa = PBXBuildFile;
+			fileRef = 1512F7CAA4203FDFF2D69EF9;
+		};
+		4DD8FFF78B761DBF1958E7C3 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (F3309C5B7A07B25905A979F9,);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1CEA22069D7EC8ACE31B4B5A = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		03ADE49BAD0560F02886AEF2 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1F225752A8211FB45A5FEC5B = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				"SWIFT_VERSION" = "5.0";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "$(WAXJOT_ID).watchkitapp.face";
+				"MARKETING_VERSION" = "0.1.0";
+				"CURRENT_PROJECT_VERSION" = 49;
+				"INFOPLIST_FILE" = "Config/Widget.plist";
+				"GENERATE_INFOPLIST_FILE" = NO;
+				SDKROOT = watchos;
+				"SUPPORTED_PLATFORMS" = "watchos watchsimulator";
+				"CODE_SIGN_STYLE" = Automatic;
+				"TARGETED_DEVICE_FAMILY" = 4;
+				"SKIP_INSTALL" = YES;
+				"LD_RUNPATH_SEARCH_PATHS" = ("$(inherited)","@executable_path/Frameworks","@executable_path/../../Frameworks",);
+				"WATCHOS_DEPLOYMENT_TARGET" = "26.0";
+				"CODE_SIGN_ENTITLEMENTS" = "Config/Watch.entitlements";
+				"APPLICATION_EXTENSION_API_ONLY" = YES;
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"DEBUG_INFORMATION_FORMAT" = dwarf;
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG $(inherited)";
+				"ONLY_ACTIVE_ARCH" = YES;
+				"ENABLE_TESTABILITY" = YES;
+			};
+			baseConfigurationReference = 88CEAA489E5229503EE15E09;
+		};
+		B12AB7DF8747B0AEE9640826 = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				"SWIFT_VERSION" = "5.0";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "$(WAXJOT_ID).watchkitapp.face";
+				"MARKETING_VERSION" = "0.1.0";
+				"CURRENT_PROJECT_VERSION" = 49;
+				"INFOPLIST_FILE" = "Config/Widget.plist";
+				"GENERATE_INFOPLIST_FILE" = NO;
+				SDKROOT = watchos;
+				"SUPPORTED_PLATFORMS" = "watchos watchsimulator";
+				"CODE_SIGN_STYLE" = Automatic;
+				"TARGETED_DEVICE_FAMILY" = 4;
+				"SKIP_INSTALL" = YES;
+				"LD_RUNPATH_SEARCH_PATHS" = ("$(inherited)","@executable_path/Frameworks","@executable_path/../../Frameworks",);
+				"WATCHOS_DEPLOYMENT_TARGET" = "26.0";
+				"CODE_SIGN_ENTITLEMENTS" = "Config/Watch.entitlements";
+				"APPLICATION_EXTENSION_API_ONLY" = YES;
+				"SWIFT_COMPILATION_MODE" = wholemodule;
+				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+				"VALIDATE_PRODUCT" = YES;
+			};
+			baseConfigurationReference = 88CEAA489E5229503EE15E09;
+		};
+		686FB414A1A2F14C5D43BF53 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (1F225752A8211FB45A5FEC5B,B12AB7DF8747B0AEE9640826,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FB2868184564BE1F57B055A4 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 686FB414A1A2F14C5D43BF53;
+			buildPhases = (4DD8FFF78B761DBF1958E7C3,1CEA22069D7EC8ACE31B4B5A,03ADE49BAD0560F02886AEF2,);
+			buildRules = ();
+			dependencies = ();
+			fileSystemSynchronizedGroups = (BEFF8D37109FE35FA399ED84,);
+			name = "WaxJot Face";
+			productName = "WaxJot Face";
+			productReference = F0BA26E2003D5ED8F0CA6D96;
+			productType = "com.apple.product-type.app-extension";
+		};
+		B908E7320E1A43FB9491AFBE = {
+			isa = PBXFileReference;
+			path = "BackupActivity/BackupAttributes.swift";
+			sourceTree = "<group>";
+			lastKnownFileType = "sourcecode.swift";
+		};
+		921D536440A14C63B374414D = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BackupActivity;
+			sourceTree = "<group>";
+		};
+		1A24167056824F84AD2A786C = {
+			isa = PBXFileReference;
+			path = "Config/BackupActivity.plist";
+			lastKnownFileType = "text.plist.xml";
+			sourceTree = "<group>";
+		};
+		E9BA7A0653AC4D1287E87A32 = {
+			isa = PBXFileReference;
+			explicitFileType = "wrapper.app-extension";
+			includeInIndex = 0;
+			path = "WaxJot Backup.appex";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		BCD7BF3DC706456FA66317EB = {
+			isa = PBXBuildFile;
+			fileRef = B908E7320E1A43FB9491AFBE;
+		};
+		95555606B74045439D427DEE = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0;
+			proxyType = 1;
+			remoteGlobalIDString = 8A0C5E2D3BBA4BDAB8C94892;
+			remoteInfo = "WaxJot Backup";
+		};
+		56FD7E2C76134DA190A1D657 = {
+			isa = PBXTargetDependency;
+			target = 8A0C5E2D3BBA4BDAB8C94892;
+			targetProxy = 95555606B74045439D427DEE;
+		};
+		95BE778C3D2F471CA74DD5BC = {
+			isa = PBXBuildFile;
+			fileRef = E9BA7A0653AC4D1287E87A32;
+			settings = {
+				ATTRIBUTES = (RemoveHeadersOnCopy,);
+			};
+		};
+		13FA0574550B4ECEA8FAA427 = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (95BE778C3D2F471CA74DD5BC,);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5D0161A447214C249364D902 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D4B619D45E074324980A1C6F = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D553A60085BD42E3B4FD467A = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0BA8B1AD7B504D47AB11B74E = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				"SWIFT_VERSION" = "5.0";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "$(WAXJOT_ID).backup";
+				"MARKETING_VERSION" = "0.1.0";
+				"CURRENT_PROJECT_VERSION" = 49;
+				"INFOPLIST_FILE" = "Config/BackupActivity.plist";
+				"GENERATE_INFOPLIST_FILE" = NO;
+				SDKROOT = iphoneos;
+				"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+				"CODE_SIGN_STYLE" = Automatic;
+				"TARGETED_DEVICE_FAMILY" = 1;
+				"SKIP_INSTALL" = YES;
+				"LD_RUNPATH_SEARCH_PATHS" = ("$(inherited)","@executable_path/Frameworks","@executable_path/../../Frameworks",);
+				"IPHONEOS_DEPLOYMENT_TARGET" = "26.0";
+				"SUPPORTS_MACCATALYST" = NO;
+				"APPLICATION_EXTENSION_API_ONLY" = YES;
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"DEBUG_INFORMATION_FORMAT" = dwarf;
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG $(inherited)";
+				"ONLY_ACTIVE_ARCH" = YES;
+				"ENABLE_TESTABILITY" = YES;
+			};
+			baseConfigurationReference = 88CEAA489E5229503EE15E09;
+		};
+		D313D1D2E3504BCE92DC326E = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				"SWIFT_VERSION" = "5.0";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "$(WAXJOT_ID).backup";
+				"MARKETING_VERSION" = "0.1.0";
+				"CURRENT_PROJECT_VERSION" = 49;
+				"INFOPLIST_FILE" = "Config/BackupActivity.plist";
+				"GENERATE_INFOPLIST_FILE" = NO;
+				SDKROOT = iphoneos;
+				"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+				"CODE_SIGN_STYLE" = Automatic;
+				"TARGETED_DEVICE_FAMILY" = 1;
+				"SKIP_INSTALL" = YES;
+				"LD_RUNPATH_SEARCH_PATHS" = ("$(inherited)","@executable_path/Frameworks","@executable_path/../../Frameworks",);
+				"IPHONEOS_DEPLOYMENT_TARGET" = "26.0";
+				"SUPPORTS_MACCATALYST" = NO;
+				"APPLICATION_EXTENSION_API_ONLY" = YES;
+				"SWIFT_COMPILATION_MODE" = wholemodule;
+				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+				"VALIDATE_PRODUCT" = YES;
+			};
+			baseConfigurationReference = 88CEAA489E5229503EE15E09;
+		};
+		DF420C71A88B41AF8135B30D = {
+			isa = XCConfigurationList;
+			buildConfigurations = (0BA8B1AD7B504D47AB11B74E,D313D1D2E3504BCE92DC326E,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8A0C5E2D3BBA4BDAB8C94892 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DF420C71A88B41AF8135B30D;
+			buildPhases = (5D0161A447214C249364D902,D4B619D45E074324980A1C6F,D553A60085BD42E3B4FD467A,);
+			buildRules = ();
+			dependencies = ();
+			fileSystemSynchronizedGroups = (921D536440A14C63B374414D,);
+			name = "WaxJot Backup";
+			productName = "WaxJot Backup";
+			productReference = E9BA7A0653AC4D1287E87A32;
+			productType = "com.apple.product-type.app-extension";
+		};
+		EFAD004DBD1F4262B191F9CD = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.cfbundle;
+			includeInIndex = 0;
+			path = WaxJotUITests.xctest;
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		5580F87207EE4A4E80B26387 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		638BAFA91CE74F359BDA97E4 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2E1FD900B5D4015B7A7888A = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1C3BBE365536448E80C0E540 = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0;
+			proxyType = 1;
+			remoteGlobalIDString = D1C19036C8F1FB9192789975;
+			remoteInfo = WaxJot;
+		};
+		D7F6FA5096A1479187593AB2 = {
+			isa = PBXTargetDependency;
+			target = D1C19036C8F1FB9192789975;
+			targetProxy = 1C3BBE365536448E80C0E540;
+		};
+		08BAD7AF33B443619BBDEC03 = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 26;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(WAXJOT_ID).uitests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = iphonesimulator;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = WaxJot;
+			};
+		};
+		5405FBE4FA0D4D84B442AF0B = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 26;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(WAXJOT_ID).uitests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = iphonesimulator;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = WaxJot;
+			};
+		};
+		8A8580C1F8ED4971A91A2986 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (08BAD7AF33B443619BBDEC03,5405FBE4FA0D4D84B442AF0B,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7B9DF789DF584D1F94454528 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8A8580C1F8ED4971A91A2986;
+			buildPhases = (5580F87207EE4A4E80B26387,638BAFA91CE74F359BDA97E4,A2E1FD900B5D4015B7A7888A,);
+			buildRules = ();
+			dependencies = (D7F6FA5096A1479187593AB2,);
+			fileSystemSynchronizedGroups = (90E79A6B58AF4EA096AF3888,);
+			name = WaxJotUITests;
+			productName = WaxJotUITests;
+			productReference = EFAD004DBD1F4262B191F9CD;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		FBDC4F23F93125BBEEAE800C = {
+			isa = PBXGroup;
+			children = (77BE62EF51D30610196C604D,A6BD51A0F011CB10C4980A8C,F0BA26E2003D5ED8F0CA6D96,E9BA7A0653AC4D1287E87A32,EFAD004DBD1F4262B191F9CD,);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DC76E9F0C0006E8F919E0C51 = {
+			isa = PBXGroup;
+			children = (88CEAA489E5229503EE15E09,1512F7CAA4203FDFF2D69EF9,B908E7320E1A43FB9491AFBE,DB26B3A185073B68B63F9AA9,5CD1A383A7404637B55B9754,4255A16917CA1E7AB6C2EC01,5DEC6C70C0EC88F50B89B35B,BEFF8D37109FE35FA399ED84,921D536440A14C63B374414D,8D52EBE5ACA6E30A05BCA76F,90E79A6B58AF4EA096AF3888,D802B149BE3EC4510856FC4B,BB57CB4DC927812484CF2385,3E024C54079EC8F53DC45607,1A24167056824F84AD2A786C,FBDC4F23F93125BBEEAE800C,);
+			sourceTree = "<group>";
+		};
+		BFD315016DE16320F7E2120C = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				"CLANG_ENABLE_MODULES" = YES;
+				"CLANG_ENABLE_OBJC_ARC" = YES;
+				"ENABLE_USER_SCRIPT_SANDBOXING" = YES;
+				"SWIFT_STRICT_CONCURRENCY" = targeted;
+				"SWIFT_EMIT_LOC_STRINGS" = YES;
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"DEBUG_INFORMATION_FORMAT" = dwarf;
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG $(inherited)";
+				"ONLY_ACTIVE_ARCH" = YES;
+				"ENABLE_TESTABILITY" = YES;
+			};
+			baseConfigurationReference = 88CEAA489E5229503EE15E09;
+		};
+		1D8C0C6B1D22EA8C7669B263 = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				"CLANG_ENABLE_MODULES" = YES;
+				"CLANG_ENABLE_OBJC_ARC" = YES;
+				"ENABLE_USER_SCRIPT_SANDBOXING" = YES;
+				"SWIFT_STRICT_CONCURRENCY" = targeted;
+				"SWIFT_EMIT_LOC_STRINGS" = YES;
+				"SWIFT_COMPILATION_MODE" = wholemodule;
+				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+				"VALIDATE_PRODUCT" = YES;
+			};
+			baseConfigurationReference = 88CEAA489E5229503EE15E09;
+		};
+		BC6A339383728CF3C9D01E0D = {
+			isa = XCConfigurationList;
+			buildConfigurations = (BFD315016DE16320F7E2120C,1D8C0C6B1D22EA8C7669B263,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		98F54143AB4E86B28C3AFEE0 = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					D1C19036C8F1FB9192789975 = {
+						CreatedOnToolsVersion = "27.3";
+						ProvisioningStyle = Automatic;
+					};
+					27C210E59AA90345C87CFFA4 = {
+						CreatedOnToolsVersion = "27.3";
+						ProvisioningStyle = Automatic;
+					};
+					FB2868184564BE1F57B055A4 = {
+						CreatedOnToolsVersion = "27.3";
+						ProvisioningStyle = Automatic;
+					};
+					8A0C5E2D3BBA4BDAB8C94892 = {
+						CreatedOnToolsVersion = "27.3";
+						ProvisioningStyle = Automatic;
+					};
+					7B9DF789DF584D1F94454528 = {
+						CreatedOnToolsVersion = "27.3";
+						TestTargetID = D1C19036C8F1FB9192789975;
+					};
+				};
+			};
+			buildConfigurationList = BC6A339383728CF3C9D01E0D;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en,Base,);
+			packageReferences = (DCB474987B1647E39EA63341,);
+			mainGroup = DC76E9F0C0006E8F919E0C51;
+			productRefGroup = FBDC4F23F93125BBEEAE800C;
+			projectDirPath = "";
+			projectRoot = "";
+			preferredProjectObjectVersion = 77;
+			targets = (D1C19036C8F1FB9192789975,27C210E59AA90345C87CFFA4,FB2868184564BE1F57B055A4,8A0C5E2D3BBA4BDAB8C94892,7B9DF789DF584D1F94454528,);
+		};
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0;
+}

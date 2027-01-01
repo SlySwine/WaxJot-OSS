@@ -1,0 +1,15 @@
+// Override this in an untracked Local.xcconfig when signing a private copy.
+WAXJOT_ID = org.waxjot.recorder
+WAXJOT_GROUP = group.$(WAXJOT_ID).face
+WAXJOT_WATCH_ICON = WaxWhite
+#include? "WatchIcon.local.xcconfig"
+ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES[sdk=iphone*] = WaxGold WaxPink WaxRed WaxGreen WaxBlue WaxPurple WaxTeal
+// Opt in only when the two app profiles include Time Sensitive Notifications.
+// The face and Live Activity extensions never request this capability.
+WAXJOT_TIME_SENSITIVE = NO
+WAXJOT_WATCH_ENTITLEMENTS_NO = Config/Watch.entitlements
+WAXJOT_WATCH_ENTITLEMENTS_YES = Config/WatchAlerts.entitlements
+WAXJOT_PHONE_ENTITLEMENTS_YES = Config/PhoneAlerts.entitlements
+WAXJOT_ALERT_FLAG_YES = -DWAXJOT_TIME_SENSITIVE
+OTHER_SWIFT_FLAGS = $(inherited) $(WAXJOT_ALERT_FLAG_$(WAXJOT_TIME_SENSITIVE))
+#include? "Local.xcconfig"

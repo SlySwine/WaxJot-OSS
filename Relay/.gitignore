@@ -1,0 +1,13 @@
+# Keep secrets outside this directory even during local development.
+.env*
+*.crt
+*.pem
+*.key
+*.token
+*.log
+*.pfx
+*.p12
+*.der
+*.jwk
+secrets/
+node_modules/
