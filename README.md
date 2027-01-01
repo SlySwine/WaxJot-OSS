@@ -1,10 +1,10 @@
 # WaxJot
 
-**v0.1.0 Developer Preview · Build 49**
+**v0.1.1 Developer Preview · Build 50**
 
 Record a conversation on Apple Watch or iPhone, then review the audio, transcript and notes in the iPhone Library. Build and sign your own copy in Xcode.
 
-[Download the source ZIP](https://github.com/SlySwine/WaxJot-OSS/archive/refs/tags/v0.1.0.zip) · [Installation guide](docs/StartHere.md) · [Privacy](docs/Privacy.md)
+[Download the source ZIP](https://github.com/SlySwine/WaxJot-OSS/archive/refs/tags/v0.1.1.zip) · [Installation guide](docs/StartHere.md) · [Privacy](docs/Privacy.md)
 
 ## Build a private copy
 

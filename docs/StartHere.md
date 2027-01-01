@@ -12,7 +12,7 @@ WaxJot can record on either device. Your Watch can record away from your phone a
 
 ## 1. Download the project
 
-[Download the v0.1.0 source ZIP](https://github.com/SlySwine/WaxJot-OSS/archive/refs/tags/v0.1.0.zip) or choose **Code → Download ZIP** on the project page for the latest source. Unzip the download and open the extracted folder. A Mac and Xcode are required to build and sign your own copy.
+[Download the v0.1.1 source ZIP](https://github.com/SlySwine/WaxJot-OSS/archive/refs/tags/v0.1.1.zip) or choose **Code → Download ZIP** on the project page for the latest source. Unzip the download and open the extracted folder. A Mac and Xcode are required to build and sign your own copy.
 
 **Just looking?** Open `WaxJot.xcodeproj`, choose the **WaxJot** scheme and an iPhone simulator, then press **⌘R**. Choose **Explore a sample meeting**. The sample lets you try search, timestamps and notes without recording. Real Watch transfer needs the paired devices.
 
@@ -44,15 +44,23 @@ For the face button, press and hold a **Modular** face, tap **Edit**, swipe to c
 
 ## 5. Make one short recording
 
-1. Get permission from everyone taking part. On the Watch, turn off **Practice** and allow microphone access when prompted.
+1. Get permission from everyone taking part. On the Watch, turn off **Practice**. When WaxJot asks **Enable recording?**, tap **Enable**. Allow microphone access if watchOS asks.
 2. Tap **Record**. Wait for **Recording** and the timer. Say a test sentence, wait ten seconds, then tap **Stop**.
 3. Open **Library** on your iPhone, tap the new meeting and play it back. If the Watch says **Waiting for iPhone**, keep both devices nearby and use **Retry transfer** if shown. Leave the Watch copy in place until transfer finishes.
 
 ## Choose how to make notes
 
-**On your iPhone** — Open the gear, choose **Transcription & notes**, set **Transcription** and **Notes & Ask** to **On iPhone**, then choose **Use on-device processing** and **Save settings**. Choose your language. Some languages need a [model download](Whisper.md). Open the meeting to transcribe it if prompted.
+### Use your iPhone without a cloud account
 
-**With your own cloud account** — Follow the [setup and billing guide](OpenAI.md). A private server handles paid audio transcription. Connecting ChatGPT for text does not supply API credits. The source download contains no shared access to anyone else's account. Keep all keys and passwords out of the project.
+1. Tap the gear in the Library, then **Transcription & notes**.
+2. Set **Transcription** to **On iPhone** first. That makes **On iPhone** available under **Notes & Ask**. Select it there too.
+3. Tap **Use on-device processing**, then **Save settings**. Return to Settings and choose **Language**.
+4. For **Bosanski** or **Automatic · Mixed**, tap **Download Whisper · 574 MB**, then **Download 574 MB**. Keep the app open until the download finishes. [About local Whisper](Whisper.md)
+5. Open the meeting to transcribe it if prompted. Local notes and questions need a compatible iPhone with Apple Intelligence enabled and its model ready. Recording and playback work independently.
+
+### Optional cloud setup
+
+Follow the [setup and billing guide](OpenAI.md). A private server handles paid audio transcription. Connecting ChatGPT for text does not supply API credits. The source download contains no shared access to anyone else's account. Keep all keys and passwords out of the project.
 
 ## Try a scheduled recording
 

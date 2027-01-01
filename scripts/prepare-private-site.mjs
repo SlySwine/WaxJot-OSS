@@ -1,5 +1,5 @@
-import { readFile, writeFile } from 'node:fs/promises'
-import { resolve } from 'node:path'
+import { mkdir, readFile, writeFile } from 'node:fs/promises'
+import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 // Reproducible, dependency-free Worker assembly. No credentials or Site IDs
@@ -12,4 +12,5 @@ const parts = await Promise.all(['events', 'handler', 'status', 'site'].map(asyn
     .replace(/^export function /gm, 'function ')
     .replace(/^export const /gm, 'const ')
 }))
+await mkdir(dirname(destination), { recursive: true })
 await writeFile(destination, parts.join('\n'))

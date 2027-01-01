@@ -14,6 +14,8 @@ The relay keeps an OpenAI project key on a server you control. A paired iPhone c
 
 This route uses `site.mjs`, `status.mjs`, `handler.mjs` and `events.mjs`. Keep the Site restricted to **only its owner**. The adapter relies on the hosting service to authenticate every visit and service request before entering this code. Making it public would remove this protection.
 
+To assemble the worker locally with Node.js 22 or later, run `node scripts/prepare-private-site.mjs` from the project root. This writes `.build/PrivateWaxJotSite/worker/index.js`. It does not deploy a Site or configure credentials. Use only an owner-private deployment that enforces the access checks described above.
+
 1. Configure `OPENAI_API_KEY` through the supported server-side Site secret flow. Keep the value out of source, deployment manifests, browser code and the iPhone. Enable only the needed endpoints for the key, Responses for Astra and Audio Transcriptions for GPT-Transcribe.
 2. Pair the iPhone with that exact Site’s HTTPS origin and service credential. The app validates the two-label host under `chatgpt.site`. It sends the credential only in `OAI-Sites-Authorization` to that origin. The hosting service consumes it. Use only the owner’s own Site.
 3. The phone checks `GET /v1/waxjot` with the header `WaxJot-Audio-Options: 1`. Version 1 replies include `audioOnly: true`, `astraOnly: false` and allowlists for `audioModels` and `reasoningEfforts`. The legacy `astraAudio` flag indicates key configuration. Without this header older builds receive the original Astra-only handshake. A newer phone talking to an older Site permits only Astra Low. The check sends no recording and makes no model request. It cannot establish the balance, model access or key validity.
@@ -77,7 +79,7 @@ From the checkout, this example enables **only Astra audio**. Substitute the Mac
 WAXJOT_ENABLE=1 WAXJOT_BIND="$(tailscale ip -4)" WAXJOT_ASTRA_ONLY=1 node Relay/server.mjs
 ```
 
-On the iPhone, open **Settings → Transcription & notes**. Choose **GPT-6.3 Astra** for transcription and **ChatGPT plan** for notes. Use the HTTPS origin, for example `https://recorder.example.ts.net:8443`, and the `wj_` code from `pairing.token`. Choose **Verify and save**. For a LAN connection, allow local network access when prompted. Stop the server with Control-C.
+On the iPhone, open **Settings → Transcription & notes**. Choose **GPT-6.3 Astra** for transcription and **ChatGPT plan** for notes. Tap **Connect ChatGPT** and authorize your own eligible account. Wait for its model list and choose a supported model and reasoning level. **Verify and save** stays disabled until plan access and the connection details are ready. Use the HTTPS origin, for example `https://recorder.example.ts.net:8443`, and the `wj_` code from `pairing.token`. Leave automatic processing off for the first test. Tap **Verify and save**, review where the audio and text will go, then tap **Save settings**. For a LAN connection, allow local network access when prompted. Stop the server with Control-C.
 
 | Setting | Behavior |
 | --- | --- |
